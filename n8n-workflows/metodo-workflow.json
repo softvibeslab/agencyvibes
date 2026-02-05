@@ -1,0 +1,28 @@
+{
+  "name": "Metodo Definitivo - Estrategia de Contenido",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Webhook de Entrada",
+      "type": "n8n-nodes-base.webhook",
+      "position": [250, 300],
+      "webhookId": "metodo-entrada"
+    },
+    {
+      "parameters": {
+        "agent": "claude-sonnet",
+        "prompt": "Actua como experto en metodologia de contenido. Ejecuta el METODO DEFINITIVO para crear estrategia de marketing."
+      },
+      "name": "Agente IA",
+      "type": "n8n-nodes-base.openAi",
+      "position": [450, 300]
+    }
+  ],
+  "connections": [
+    {
+      "index": 0,
+      "source": 0,
+      "target": 1
+    }
+  ]
+}
